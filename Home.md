@@ -8,3 +8,4 @@
 * Un-Paywall
 * Cronjob anlegen: API für LHM
 
+* Oberfläche fur Anstossen einzelner Tasks mit Monitoring 
