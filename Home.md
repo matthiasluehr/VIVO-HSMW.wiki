@@ -3,4 +3,4 @@
 ## Regelmäßige Tasks
 
 * IDM Update
-* Projket aus FSV
+* Projekte aus FSV
